@@ -65,6 +65,11 @@ windows-registry = "0.6"
 # text editor on a fake clock.
 gpui-kit = { package = "mhr-gpui-kit", version = "=0.8.2", features = ["writing", "fonts", "test-support"] }
 
+# The gpui fork's screenshot harness, at the release GPUI Kit builds with, for
+# tests that draw a jot window to pixels on Mesa's software Vulkan driver.
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+gpui-screenshot = { package = "mhr-gpui-screenshot", version = "=0.2.0" }
+
 [profile.release]
 opt-level = 3
 lto = true

@@ -3115,6 +3115,7 @@ dependencies = [
  "libc",
  "log",
  "mhr-gpui-kit",
+ "mhr-gpui-screenshot",
  "rfd",
  "ropey",
  "rust-embed",
@@ -3928,6 +3929,21 @@ dependencies = [
  "mhr-gpui-web",
  "mhr-gpui-wgpu",
  "mhr-gpui-windows",
+]
+
+[[package]]
+name = "mhr-gpui-screenshot"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0bf74997989aca2c493412f50c0569113bb7f180cf07d2e1b2b06ab887b869d6"
+dependencies = [
+ "anyhow",
+ "base64",
+ "image",
+ "mhr-gpui",
+ "mhr-gpui-wgpu",
+ "png 0.18.1",
+ "sha2 0.10.9",
 ]
 
 [[package]]

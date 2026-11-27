@@ -48,14 +48,16 @@ jobs:
         with:
           components: clippy
           cache-save-if: ${{ github.ref == 'refs/heads/main' }}
-      # Headers for GPUI's Linux platform. Jot's tests run on GPUI's test
-      # platform, so no display is needed.
+      # Headers for GPUI's Linux platform, and lavapipe, Mesa's software
+      # Vulkan driver, which the tests that draw a window to pixels use. Jot's
+      # tests run on GPUI's test platform, so no display or GPU is needed.
       - name: Install system dependencies
         if: ${{ runner.os == 'Linux' }}
         run: |
           sudo apt-get update
           sudo apt-get install -y \
-            libfontconfig-dev libwayland-dev libxkbcommon-x11-dev
+            libfontconfig-dev libwayland-dev libxkbcommon-x11-dev \
+            libvulkan1 mesa-vulkan-drivers
       # mhr-gpui-apple's build script compiles its shaders with Xcode's Metal
       # compiler, which Xcode 26 installs as a separate component.
       - name: Install the Metal toolchain

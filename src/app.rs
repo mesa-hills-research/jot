@@ -19,6 +19,10 @@ use gpui_kit::prelude::FluentBuilder;
 use gpui_kit::*;
 use std::path::PathBuf;
 
+// The window drawn to pixels, which GPUI's screenshot harness does on Linux.
+#[cfg(all(test, target_os = "linux"))]
+mod tests;
+
 /// A jot window: its tabs and documents, and the settings page.
 pub struct JotApp {
     app_state: Entity<AppState>,
