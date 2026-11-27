@@ -3666,9 +3666,9 @@ dependencies = [
 
 [[package]]
 name = "mhr-gpui-kit"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "acd30efb06c77a451f8f8db2125d92f841b46101f63889d3411f0cd1143cd773"
+checksum = "c6f6e5c99ce90c5373b17e584d242892acb030b9db3fde3f0e5509687c151196"
 dependencies = [
  "mhr-gpui",
  "mhr-gpui-kit-assets",
@@ -3681,9 +3681,9 @@ dependencies = [
 
 [[package]]
 name = "mhr-gpui-kit-assets"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0d5cc9d8513bc2977dcc399f95d824dbd491513e306b229492881e50de16865e"
+checksum = "342b436ce163085ec26f200f6fb4e6b58be6bbaaf63e3ff86b44ebd27da25ccc"
 dependencies = [
  "anyhow",
  "gpui-pre-reqwest",
@@ -3696,9 +3696,9 @@ dependencies = [
 
 [[package]]
 name = "mhr-gpui-kit-base"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3eaacd44bb5f1b0e8989f7bed5e88d616f33bf8ab5a34749a2b82a3abca709cf"
+checksum = "85af674f62fb35e4c08df95af1786bd9a720d3bb9ccb23f786d7fd1e71a79710"
 dependencies = [
  "aho-corasick",
  "anyhow",
@@ -3739,9 +3739,9 @@ dependencies = [
 
 [[package]]
 name = "mhr-gpui-kit-component"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5d08c616570fb5624a6073b6dfeb6941763233645721fb525a18805bcf2e60a3"
+checksum = "4da22a543e5e7520e75e65109a18e1f8af3e0e154f3ebd79a66873b6d3948942"
 dependencies = [
  "anyhow",
  "chrono",
@@ -3786,9 +3786,9 @@ dependencies = [
 
 [[package]]
 name = "mhr-gpui-kit-component-macros"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7400231f0068dfc98a6ffdbb84026a8b8c9c6bd8f9ec7e67e4dadfcd5407ab64"
+checksum = "aa0baae1d28c750d07c387583976af4b8612b74c4367d1566f896219b0cc6d3f"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -3798,9 +3798,9 @@ dependencies = [
 
 [[package]]
 name = "mhr-gpui-kit-writing"
-version = "0.8.1"
+version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc0649e481c9ddc4d07dc40a6d4fae7d6dbdc6dc848f0e50b3f4c2c6ebabf599"
+checksum = "b0cb71f90d24e4b1c5700a19fed70e6517a17d39ab97c0e94e3768d24d702cb8"
 dependencies = [
  "anyhow",
  "log",
